@@ -1,0 +1,22 @@
+Top teams by mean simulated final points(from MD30):
+               team  mean_final_points  mean_wins  mean_draws  mean_losses
+1           Arsenal             78.168      3.022       2.102        2.876
+2   Manchester City             72.216      3.282       2.370        3.348
+3    Manchester Utd             63.631      3.472       2.215        3.313
+4       Aston Villa             63.100      3.289       2.233        3.478
+5           Chelsea             60.660      3.438       2.346        3.216
+6         Liverpool             60.425      3.386       2.267        3.347
+7         Brentford             56.526      3.406       2.308        3.286
+8           Everton             55.251      3.310       2.321        3.369
+9        Sunderland             52.562      3.436       2.254        3.310
+10           Fulham             52.379      3.345       2.344        3.311
+11      Bournemouth             52.325      3.343       2.296        3.361
+12    Newcastle Utd             51.252      3.311       2.319        3.370
+13   Crystal Palace             50.402      3.368       2.298        3.334
+14         Brighton             48.949      3.233       2.250        3.517
+15     Leeds United             43.259      3.337       2.248        3.415
+16        Tottenham             41.147      3.328       2.163        3.509
+17         West Ham             40.560      3.409       2.333        3.258
+18  Nott'Ham Forest             40.398      3.380       2.258        3.362
+19          Burnley             31.717      3.464       2.325        3.211
+20           Wolves             26.428      2.796       2.040        3.164
